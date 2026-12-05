@@ -1,5 +1,5 @@
 # Adidas_US_Sales_Analysis_Dashboard..
-# Adidas Sales Analysis Dashboard 📊  
+ 
 # Adidas Sales Analysis Dashboard 📊
 
 ## Project Overview
